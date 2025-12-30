@@ -1,5 +1,3 @@
-“Web scraping with pagination and structured HTML using BeautifulSoup and pandas”
-
 # Web Scraping Pagination - Books to Scrape
 
 ## Project Overview
